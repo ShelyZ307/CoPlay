@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Auth Flow -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.coplay.ui.auth.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.coplay.ui.auth.RegisterFragment"
+        android:label="Register">
+        <action
+            android:id="@+id/action_register_to_profile_setup"
+            app:destination="@id/profileSetupFragment"
+            app:popUpTo="@id/registerFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileSetupFragment"
+        android:name="com.example.coplay.ui.profile.ProfileSetupFragment"
+        android:label="Profile Setup">
+        <action
+            android:id="@+id/action_profile_setup_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/profileSetupFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Main App Flow -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.coplay.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_guild_list"
+            app:destination="@id/guildListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.coplay.ui.search.SearchFragment"
+        android:label="Search Players" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.coplay.ui.favorites.FavoritesFragment"
+        android:label="Favorites">
+        <action
+            android:id="@+id/action_favorites_to_group_chat"
+            app:destination="@id/groupChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/friendsFragment"
+        android:name="com.example.coplay.ui.friends.FriendsFragment"
+        android:label="Friends">
+        <action
+            android:id="@+id/action_friends_to_private_chat"
+            app:destination="@id/privateChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="com.example.coplay.ui.chat.ChatListFragment"
+        android:label="Chats">
+        <action
+            android:id="@+id/action_chatListFragment_to_groupChatFragment"
+            app:destination="@id/groupChatFragment" />
+        <action
+            android:id="@+id/action_chatListFragment_to_privateChatFragment"
+            app:destination="@id/privateChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.coplay.ui.profile.ProfileFragment"
+        android:label="Profile">
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_profile_to_edit_profile"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_profile_to_guild_list"
+            app:destination="@id/guildListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.coplay.ui.profile.EditProfileFragment"
+        android:label="Edit Profile" />
+
+    <!-- Chat Fragments -->
+    <fragment
+        android:id="@+id/groupChatFragment"
+        android:name="com.example.coplay.ui.chat.GroupChatFragment"
+        android:label="Group Chat">
+        <argument
+            android:name="gameId"
+            app:argType="string" />
+        <argument
+            android:name="gameName"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/privateChatFragment"
+        android:name="com.example.coplay.ui.chat.PrivateChatFragment"
+        android:label="Private Chat">
+        <argument
+            android:name="friendId"
+            app:argType="string" />
+        <argument
+            android:name="friendUsername"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Guild Fragments -->
+    <fragment
+        android:id="@+id/guildListFragment"
+        android:name="com.example.coplay.ui.guild.GuildListFragment"
+        android:label="My Guilds">
+        <action
+            android:id="@+id/action_guildListFragment_to_guildDetailFragment"
+            app:destination="@id/guildDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/guildDetailFragment"
+        android:name="com.example.coplay.ui.guild.GuildDetailFragment"
+        android:label="Guild">
+        <argument
+            android:name="guildId"
+            app:argType="string" />
+        <argument
+            android:name="guildName"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_guildDetailFragment_to_guildChatFragment"
+            app:destination="@id/guildChatFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/guildChatFragment"
+        android:name="com.example.coplay.ui.guild.GuildChatFragment"
+        android:label="Guild Chat">
+        <argument
+            android:name="guildId"
+            app:argType="string" />
+        <argument
+            android:name="guildName"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

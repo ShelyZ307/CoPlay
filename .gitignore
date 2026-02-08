@@ -1,0 +1,44 @@
+# ===== Android / Gradle =====
+*.iml
+.gradle/
+build/
+.externalNativeBuild/
+.cxx/
+local.properties
+/captures/
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+!.idea/.gitignore
+!.idea/compiler.xml
+!.idea/gradle.xml
+!.idea/markdown.xml
+!.idea/migrations.xml
+!.idea/misc.xml
+!.idea/runConfigurations.xml
+!.idea/vcs.xml
+
+# Machine-specific (do NOT commit)
+.idea/AndroidProjectSystem.xml
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+
+# ===== macOS / Windows junk =====
+.DS_Store
+Thumbs.db
+nul
+
+# ===== Firebase =====
+/app/google-services.json
+
+# ===== Local AI / Logs =====
+.claude/
+CONVERSATION_LOG.md
+FULL_CONVERSATION_TRANSCRIPT.md
+FEATURE_SUGGESTIONS.md

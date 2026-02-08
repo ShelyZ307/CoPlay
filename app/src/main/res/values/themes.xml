@@ -1,0 +1,252 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CoPlay" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Force LTR layout direction -->
+        <item name="android:layoutDirection">ltr</item>
+        <item name="android:textDirection">ltr</item>
+        <item name="android:textAlignment">viewStart</item>
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_surface</item>
+        <item name="colorOnPrimaryContainer">@color/primary_light</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/surface_elevated</item>
+        <item name="colorOnSecondaryContainer">@color/secondary</item>
+
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/black</item>
+        <item name="colorTertiaryContainer">@color/surface_elevated</item>
+        <item name="colorOnTertiaryContainer">@color/tertiary</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainerHighest">@color/card_background</item>
+
+        <!-- Error Colors -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+        <item name="colorErrorContainer">@color/error_dark</item>
+
+        <!-- Other System Colors -->
+        <item name="colorOutline">@color/card_stroke</item>
+        <item name="colorOutlineVariant">@color/divider</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        <!-- Navigation Bar -->
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+
+        <!-- Window -->
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="p">shortEdges</item>
+        <item name="android:windowBackground">@color/background</item>
+
+        <!-- Ripple -->
+        <item name="colorControlHighlight">@color/ripple_primary</item>
+
+        <!-- Component Styles -->
+        <item name="materialCardViewStyle">@style/CoPlay.Card</item>
+        <item name="materialButtonStyle">@style/CoPlay.Button</item>
+        <item name="textInputStyle">@style/CoPlay.TextInputLayout</item>
+        <item name="bottomNavigationStyle">@style/CoPlay.BottomNavigation</item>
+    </style>
+
+    <style name="Theme.CoPlay" parent="Base.Theme.CoPlay" />
+
+    <!-- Card Styles -->
+    <style name="CoPlay.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="strokeColor">@color/card_stroke</item>
+        <item name="strokeWidth">@dimen/card_stroke_width</item>
+        <item name="rippleColor">@color/ripple_primary</item>
+    </style>
+
+    <style name="CoPlay.Card.Elevated">
+        <item name="cardBackgroundColor">@color/card_background_elevated</item>
+        <item name="cardElevation">@dimen/card_elevation_raised</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="CoPlay.Card.Interactive">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="rippleColor">@color/ripple_primary</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="CoPlay.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="backgroundTint">@color/primary</item>
+    </style>
+
+    <style name="CoPlay.Button.Secondary" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/surface_elevated</item>
+        <item name="android:textColor">@color/primary_light</item>
+    </style>
+
+    <style name="CoPlay.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="strokeColor">@color/card_stroke</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="CoPlay.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/button_height_sm</item>
+        <item name="android:textSize">@dimen/text_body_sm</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/primary_light</item>
+    </style>
+
+    <style name="CoPlay.Button.Icon" parent="Widget.Material3.Button.IconButton">
+        <item name="iconTint">@color/text_secondary</item>
+        <item name="rippleColor">@color/ripple_primary</item>
+    </style>
+
+    <!-- Text Input Styles -->
+    <style name="CoPlay.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/surface_elevated</item>
+        <item name="boxCornerRadiusTopStart">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/input_corner_radius</item>
+        <item name="boxStrokeColor">@color/card_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+    <!-- Bottom Navigation -->
+    <style name="CoPlay.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/background_elevated</item>
+        <item name="itemIconTint">@color/bottom_nav_colors</item>
+        <item name="itemTextColor">@color/bottom_nav_colors</item>
+        <item name="itemActiveIndicatorStyle">@style/CoPlay.BottomNavigation.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="CoPlay.BottomNavigation.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/primary_surface</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="CoPlay.Text" parent="android:Widget.TextView" />
+
+    <style name="CoPlay.Text.Heading1">
+        <item name="android:textSize">@dimen/text_heading_1</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="CoPlay.Text.Heading2">
+        <item name="android:textSize">@dimen/text_heading_2</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="CoPlay.Text.Heading3">
+        <item name="android:textSize">@dimen/text_heading_3</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="CoPlay.Text.Heading4">
+        <item name="android:textSize">@dimen/text_heading_4</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="CoPlay.Text.Body">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <style name="CoPlay.Text.BodySecondary">
+        <item name="android:textSize">@dimen/text_body_sm</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <style name="CoPlay.Text.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/text_tertiary</item>
+    </style>
+
+    <style name="CoPlay.Text.Label">
+        <item name="android:textSize">@dimen/text_overline</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="CoPlay.Text.Accent">
+        <item name="android:textSize">@dimen/text_body_sm</item>
+        <item name="android:textColor">@color/primary_light</item>
+    </style>
+
+    <!-- Chip Styles -->
+    <style name="CoPlay.Chip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/surface_elevated</item>
+        <item name="chipStrokeColor">@color/card_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">8dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="CoPlay.Chip.Primary">
+        <item name="chipBackgroundColor">@color/primary_surface</item>
+        <item name="chipStrokeColor">@color/primary</item>
+        <item name="android:textColor">@color/primary_light</item>
+    </style>
+
+    <!-- Bottom Sheet Style -->
+    <style name="Theme.CoPlay.BottomSheet" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CoPlay.BottomSheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+
+    <style name="CoPlay.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/surface</item>
+        <item name="shapeAppearance">@style/CoPlay.BottomSheet.Shape</item>
+    </style>
+
+    <style name="CoPlay.BottomSheet.Shape" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSizeTopLeft">@dimen/card_corner_radius_lg</item>
+        <item name="cornerSizeTopRight">@dimen/card_corner_radius_lg</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

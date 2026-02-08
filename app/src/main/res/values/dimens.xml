@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing System -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+    <dimen name="spacing_xxxl">48dp</dimen>
+
+    <!-- Screen Padding -->
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="screen_padding_vertical">16dp</dimen>
+
+    <!-- Card Dimensions -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_corner_radius_sm">12dp</dimen>
+    <dimen name="card_corner_radius_lg">20dp</dimen>
+    <dimen name="card_elevation">0dp</dimen>
+    <dimen name="card_elevation_raised">4dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_padding_lg">20dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+
+    <!-- Button Dimensions -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_height_sm">40dp</dimen>
+    <dimen name="button_corner_radius">12dp</dimen>
+    <dimen name="button_corner_radius_pill">26dp</dimen>
+    <dimen name="button_padding_horizontal">24dp</dimen>
+    <dimen name="button_icon_size">20dp</dimen>
+
+    <!-- Input Fields -->
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="input_corner_radius">12dp</dimen>
+    <dimen name="input_padding">16dp</dimen>
+
+    <!-- Typography Sizes -->
+    <dimen name="text_heading_1">32sp</dimen>
+    <dimen name="text_heading_2">24sp</dimen>
+    <dimen name="text_heading_3">20sp</dimen>
+    <dimen name="text_heading_4">18sp</dimen>
+    <dimen name="text_body_lg">16sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_body_sm">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_overline">11sp</dimen>
+
+    <!-- Icons -->
+    <dimen name="icon_size_sm">16dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    <dimen name="icon_size_xl">48dp</dimen>
+
+    <!-- Avatar -->
+    <dimen name="avatar_size_sm">32dp</dimen>
+    <dimen name="avatar_size_md">48dp</dimen>
+    <dimen name="avatar_size_lg">64dp</dimen>
+    <dimen name="avatar_size_xl">80dp</dimen>
+
+    <!-- Message Bubbles -->
+    <dimen name="message_bubble_radius">18dp</dimen>
+    <dimen name="message_bubble_padding_horizontal">14dp</dimen>
+    <dimen name="message_bubble_padding_vertical">10dp</dimen>
+    <dimen name="message_max_width_ratio">0.75</dimen>
+
+    <!-- Badges -->
+    <dimen name="badge_size">20dp</dimen>
+    <dimen name="badge_size_sm">12dp</dimen>
+    <dimen name="badge_text_size">11sp</dimen>
+
+    <!-- Dividers -->
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="divider_inset">16dp</dimen>
+
+    <!-- Bottom Navigation -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="bottom_nav_icon_size">24dp</dimen>
+</resources>

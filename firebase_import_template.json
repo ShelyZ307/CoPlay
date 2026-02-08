@@ -1,0 +1,40 @@
+{
+  "users": {
+    "REPLACE_WITH_USER1_UID": {
+      "userId": "REPLACE_WITH_USER1_UID",
+      "username": "ProGamer_Alex",
+      "email": "gamer1@test.com",
+      "platforms": ["PC", "PlayStation"],
+      "language": "English",
+      "playstyles": ["Competitive", "Co-op"],
+      "availabilities": ["Evening", "Weekend"],
+      "bio": "Competitive FPS player looking for serious teammates. Let's rank up!",
+      "gamesIPlay": ["1", "4", "7", "11"],
+      "favoriteGames": ["1", "4"]
+    },
+    "REPLACE_WITH_USER2_UID": {
+      "userId": "REPLACE_WITH_USER2_UID",
+      "username": "ChillPlayer_Maya",
+      "email": "gamer2@test.com",
+      "platforms": ["Mobile", "PC"],
+      "language": "Hebrew",
+      "playstyles": ["Casual", "Co-op"],
+      "availabilities": ["Flexible"],
+      "bio": "משחקת רגועה שאוהבת לשחק עם חברים. מחפשת אנשים נחמדים למשחקים מהנים!",
+      "gamesIPlay": ["6", "13", "15"],
+      "favoriteGames": ["6", "15"]
+    },
+    "REPLACE_WITH_USER3_UID": {
+      "userId": "REPLACE_WITH_USER3_UID",
+      "username": "SportsKing_Jordan",
+      "email": "gamer3@test.com",
+      "platforms": ["Xbox", "PlayStation"],
+      "language": "English",
+      "playstyles": ["Competitive", "Casual"],
+      "availabilities": ["Evening", "Weekend"],
+      "bio": "Sports games enthusiast! FIFA and Rocket League are my jam. Always up for friendly matches.",
+      "gamesIPlay": ["8", "12", "3", "9"],
+      "favoriteGames": ["8", "12"]
+    }
+  }
+}

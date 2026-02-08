@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Colors - Gaming Purple Palette -->
+    <color name="primary">#7C4DFF</color>
+    <color name="primary_variant">#651FFF</color>
+    <color name="primary_dark">#5E35B1</color>
+    <color name="primary_light">#B388FF</color>
+    <color name="primary_surface">#1A1625</color>
+
+    <!-- Secondary Accent - Cyan/Teal -->
+    <color name="secondary">#00E5FF</color>
+    <color name="secondary_variant">#00B8D4</color>
+    <color name="secondary_dark">#0097A7</color>
+
+    <!-- Tertiary Accent - Success/Online Green -->
+    <color name="tertiary">#69F0AE</color>
+    <color name="tertiary_dark">#00C853</color>
+
+    <!-- Background Hierarchy (Dark Theme) -->
+    <color name="background">#0D0B12</color>
+    <color name="background_elevated">#151320</color>
+    <color name="surface">#1C1A27</color>
+    <color name="surface_elevated">#252336</color>
+    <color name="surface_bright">#2E2B42</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#1E1C2E</color>
+    <color name="card_background_elevated">#262438</color>
+    <color name="card_stroke">#3D3A50</color>
+
+    <!-- Text Colors -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A8A5B8</color>
+    <color name="text_tertiary">#6E6B7B</color>
+    <color name="text_hint">#5A5869</color>
+
+    <!-- Status Colors -->
+    <color name="error">#FF5252</color>
+    <color name="error_dark">#D32F2F</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="success">#69F0AE</color>
+    <color name="warning">#FFD740</color>
+    <color name="info">#40C4FF</color>
+
+    <!-- Interactive States -->
+    <color name="ripple_light">#1AFFFFFF</color>
+    <color name="ripple_primary">#337C4DFF</color>
+    <color name="divider">#2A2838</color>
+    <color name="divider_light">#3D3A50</color>
+
+    <!-- Message Bubble Colors -->
+    <color name="message_sent_bg">#7C4DFF</color>
+    <color name="message_sent_text">#FFFFFF</color>
+    <color name="message_received_bg">#252336</color>
+    <color name="message_received_text">#FFFFFF</color>
+
+    <!-- Special UI Elements -->
+    <color name="online_indicator">#69F0AE</color>
+    <color name="unread_badge">#FF5252</color>
+    <color name="guild_master">#FFD740</color>
+    <color name="guild_manager">#40C4FF</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_primary_start">#7C4DFF</color>
+    <color name="gradient_primary_end">#00E5FF</color>
+    <color name="gradient_card_start">#252336</color>
+    <color name="gradient_card_end">#1C1A27</color>
+</resources>
